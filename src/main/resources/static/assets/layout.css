@@ -1,0 +1,157 @@
+.desk{display:grid;grid-template-columns:212px minmax(0,1fr);gap:28px;align-items:start}
+.side{padding:14px;position:sticky;top:14px;display:grid;gap:5px}
+.who{padding:12px 10px 19px;border-bottom:1px solid var(--line);margin-bottom:10px;overflow-wrap:anywhere}
+.who b{display:block;margin-bottom:4px}
+.side a,.side .exit{display:flex;align-items:center;justify-content:flex-start;gap:10px;font-weight:500;color:var(--muted);border-radius:9px;padding:12px;font-size:14px}
+.side .exit{margin-top:30px}
+.side a:hover,.side .exit:hover{background:var(--soft)}
+.side a.current{background:var(--green);color:white}
+.work,.work>*{min-width:0}
+.work .titlebar{margin:0 0 22px}
+.work h1{font-size:30px}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.metric{padding:20px;background:linear-gradient(120deg,#f4f8f2,#f8faf7);color:var(--green)}
+.metric small{font-size:13px;margin:8px 0 4px}
+.metric strong{font-size:clamp(17px,1.5vw,23px);letter-spacing:-.04em}
+.scroll{max-width:100%;overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:13px;text-align:left;line-height:1.5}
+td,th{padding:13px 10px;vertical-align:middle;min-width:80px}
+th{background:var(--soft);font-size:12px;color:#4e6658;white-space:nowrap;font-weight:600}
+th:first-child{border-radius:9px 0 0 9px}th:last-child{border-radius:0 9px 9px 0}
+tr+tr{border-top:1px solid var(--line)}
+table .photo{width:48px}
+td b{font-weight:600;display:block;min-width:106px}
+td:has(.iconbtn){min-width:45px;text-align:right}
+.bar{margin-bottom:18px}
+.pick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.pick label{display:flex;align-items:center;justify-content:center;padding:6px;border:1px solid var(--line);border-radius:12px;cursor:pointer}
+.pick label:has(input:checked){border-color:var(--green)}
+.pick .photo{width:62%}
+.posgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.posgrid form{position:sticky;top:14px}
+.positem{padding:10px 0;justify-content:flex-start;gap:13px;text-align:left;border-bottom:1px solid var(--line);width:100%;font-weight:600;font-size:14px}
+.positem:hover{color:var(--green);background:var(--soft)}
+.posgrid .itemline{font-size:13px;flex-wrap:wrap;gap:9px}
+.posgrid .itemline .photo{width:40px}
+.posgrid .itemline>div:not(.photo,.stepper){min-width:95px}
+.posgrid .stepper button{width:28px;height:32px}
+.reportsForm{grid-template-columns:repeat(3,1fr);align-items:end}
+.reportsForm .row,.reportsForm .error{grid-column:1/-1}
+.report h3{margin-bottom:8px}
+.report .metrics{margin:18px 0}
+@media(max-width:1190px){
+.nav{gap:15px}.brand{font-size:22px}.brand img{width:40px}.navright{gap:7px}.nav .btn{font-size:13px;padding:8px 14px}
+nav{gap:18px}nav a{font-size:13px}.vline{margin:0 3px}
+.wrap{width:93%}
+.desk{grid-template-columns:182px minmax(0,1fr);gap:17px}
+.side{padding:9px}.work .panel{padding:16px}
+.cards{gap:16px}.cardInfo{padding:15px}
+.prodTitle{font-size:16px}.price{font-size:17px}
+.facts{font-size:12px}
+}
+@media(max-width:1030px){
+.nav{height:70px}.hamburger{display:inline-flex}nav{display:none}
+nav.open{display:grid;position:absolute;left:0;right:0;height:auto;top:100%;background:white;gap:0;box-shadow:0 15px 20px #0d241617;border-top:1px solid var(--line);padding:12px 5%}
+nav a{display:flex;justify-content:start;padding:14px 0;font-size:15px}nav a.active:after{display:none}
+.navright{gap:10px}.hero{min-height:320px;padding-block:35px}.hero h1{font-size:44px}.hero p{font-size:14px;max-width:340px}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.chip{font-size:13px;padding:9px 13px;gap:6px}.chips{gap:7px}
+.desk{display:block}.side{position:static;margin-bottom:24px;display:flex;align-items:center;overflow:auto;white-space:nowrap}
+.side .who{display:none}.side .exit{margin:0 0 0 auto}
+.columns{grid-template-columns:1fr}.columns aside{position:static}
+}
+@media(max-width:800px){
+.wrap{width:92%}.navright{gap:5px}
+.catalogHead{align-items:stretch;flex-direction:column;gap:16px}.tools .search{width:auto;flex:1;min-width:0}
+.catalogNav{align-items:flex-start;flex-direction:column;gap:8px;margin:17px 0 10px}
+#chips{max-width:100%;overflow:auto;scrollbar-width:none}.chips{flex-wrap:nowrap}
+.sorting{font-size:13px;align-self:flex-end}.sorting select{height:32px;min-height:0;font-size:13px}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.detail{grid-template-columns:1fr;gap:16px}.detail .photo{width:100%;height:200px}.detail .photo>div{height:184px;width:auto}
+.planform,.reportsForm{grid-template-columns:1fr 1fr}
+.posgrid{grid-template-columns:1fr}.posgrid form{position:static;grid-row:1}
+.hero{background-position:60% 50%}.hero p{max-width:290px}
+.minihero p{max-width:55%}
+.foot{gap:14px}.foot span{display:none}.foot .brand{margin-right:auto}
+.metric{padding:12px}
+}
+@media(max-width:600px){
+:root{font-size:14px}.nav{height:64px;gap:8px}.brand{font-size:19px;gap:5px;letter-spacing:-.95px}.brand img{width:34px}
+.nav .btn{font-size:12px;min-height:35px;padding:7px 12px;max-width:103px;overflow:hidden;white-space:nowrap}
+.nav .btn svg,.vline,.favlink{display:none}
+#main{padding:16px 0 44px}
+.hero{border-radius:18px;min-height:355px;padding:24px;justify-content:flex-end;background-position:68% center}
+.hero:before{background:linear-gradient(15deg,#062a20f2 1%,#09271dcc 30%,#081e1640 71%,transparent)}
+.hero h1{font-size:37px;line-height:1.12;margin-top:11px}
+.eyebrow{font-size:10px;letter-spacing:1.45px;gap:5px}
+.hero p{margin:12px 0 18px;max-width:96%;font-size:13px}
+.hero .row{gap:16px}.heroMore,.sun{font-size:12px;gap:6px}.sun{padding:10px 14px;min-height:42px}.hero+#catalog{margin-top:28px}
+.search{height:41px;padding:0 12px;gap:6px}.search input{font-size:13px}.tools{gap:8px}.tools .btn{min-height:41px;font-size:13px;padding:8px 12px;gap:7px}
+.chip{font-size:12px;padding:8px 12px;min-height:38px}
+.cards{gap:14px 10px}.visual{aspect-ratio:1}.card{border-radius:14px}.cardInfo{padding:12px 11px}
+.imageBtn .photo>div,.card:nth-child(4n+1) .imageBtn .photo>div{width:78%}
+.heart{right:7px;top:7px;width:27px;height:27px}.heart svg{width:15px}
+.kindLabel{font-size:10px;letter-spacing:.8px}.prodTitle{font-size:14px;line-height:1.4}.facts{font-size:10px;gap:4px}.facts svg{width:12px}.facts i{margin-inline:1px}
+.cardInfo .row{gap:4px;padding-top:12px}.cardInfo .price{font-size:14px}.plus{width:28px;height:28px;border-radius:8px}.plus svg{width:17px}
+.flag{font-size:9px;top:7px;left:7px;padding:3px 5px}
+.foot{font-size:12px}.foot .brand{width:100%}
+.panel,dialog{padding:17px;border-radius:15px}dialog{padding-top:26px}dialog h2{font-size:22px}.pair{gap:10px}
+.planform{margin:15px 0;grid-template-columns:1fr 1fr;gap:12px}.planform label:nth-child(3),.planform button{grid-column:1/-1}
+.minihero{border-radius:17px;min-height:220px;padding:22px;background-position:63% center}.minihero:before{background:#071f19a3}
+.minihero p{max-width:96%;font-size:13px}
+.titlebar{margin:9px 0 17px}
+.itemline,.orderRow{font-size:13px;gap:9px;flex-wrap:wrap}
+.itemline .photo,.orderRow .photo{width:48px}
+.itemline:has(.stepper)>div:nth-child(2){min-width:calc(100% - 80px)}
+.stepper button{width:32px;height:34px}
+.itemline .stepper{margin-right:auto}
+.orderRow{padding-inline:0}.orderRow>div:nth-child(2){min-width:calc(100% - 70px)}
+.orderRow strong{margin-left:auto}.orderRow>svg{display:none}
+.ordertools{flex-wrap:wrap}.ordertools select{max-width:none}
+.work h1{font-size:24px}.side a,.side .exit{padding:9px;font-size:13px}
+.work .panel{padding:13px}.metrics{grid-template-columns:1fr;gap:10px}
+.metric{display:flex;align-items:center;gap:10px}.metric strong{margin-left:auto}
+.bar .search{width:100%}.bar .btn{margin-left:auto}
+.reportsForm label:first-child{grid-column:1/-1}.reportsForm input{font-size:12px;padding:10px 5px}
+.pick .photo{width:60%}.pick label{padding:4px;gap:3px}
+}
+@media(max-width:380px){
+.navright{gap:1px}.nav .btn{padding:6px 8px;font-size:11px}.hero{padding:17px}.hero .row{gap:10px}.heroMore{font-size:11px}.hero h1{font-size:33px}
+.cardInfo{padding:10px 8px}.facts svg{display:none}.cardInfo .price{font-size:13px}
+}
+@media(min-width:1031px) and (max-height:815px){
+ .nav{height:70px}#main{padding-top:22px}.hero{min-height:340px;padding-block:30px;background-position:50% 56%}
+ .hero h1{font-size:50px;margin-top:11px}.hero p{margin:13px 0 20px}.hero+#catalog{margin-top:32px}.catalogNav{margin-block:18px}
+}
+@media(max-width:600px){
+ #chips{width:100%;overflow:visible}.chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+ .chip{flex-direction:column;padding:9px 0;border-radius:12px;gap:5px;font-size:clamp(9px,2.65vw,12px)}
+ .chip svg{width:20px;height:20px}.catalogNav{gap:5px}
+ nav.open .mobileSaved{display:flex;justify-content:start;padding:14px 0;color:#435049}
+ .receipt h2{overflow-wrap:anywhere}
+}
+.mobileSaved{display:none}
+@media print{
+ @page{size:A4;margin:15mm}
+ body,body:has(dialog[open]){overflow:visible;color:#111}
+ header,footer,.side,.noPrint,.close,.titlebar,.reportsForm,#toast,body:has(dialog[open]) main{display:none!important}
+ dialog[open],.wrap,.desk,.work,.panel,.scroll{display:block;position:static!important;width:100%;height:auto;max-height:none;max-width:none;border:0;box-shadow:none;padding:0;overflow:visible;margin:0}
+ dialog::backdrop{background:none;backdrop-filter:none}
+ .report .metrics{display:flex}.metric{margin-right:25px}
+ tr,.itemline{break-inside:avoid}
+ th,td{font-size:10pt;min-width:0;padding:7px}
+ .photo{display:none}
+}
+#invoicePrint{display:none;overflow-wrap:anywhere}
+@media print{
+ body:has(#invoicePrint)>:not(#invoicePrint){display:none!important}
+ #invoicePrint{display:block;width:100%}
+ #invoicePrint table{width:100%;min-width:0;margin:20px 0}
+ #invoicePrint th,#invoicePrint td{white-space:normal;color:#111}
+ #invoicePrint td:nth-child(n+3),#invoicePrint th:nth-child(n+3){text-align:right;white-space:nowrap}
+ #invoicePrint p{color:#222}
+}
+.photo.generic svg{width:55%;height:55%;color:var(--green);stroke-width:1.25}
+.chip{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:640px){.chips:has(.chip:nth-child(6)){grid-template-columns:repeat(3,minmax(0,1fr))}}
+.reportsForm label[hidden]{display:none}
